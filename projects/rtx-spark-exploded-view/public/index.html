@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="A dark, interactive exploded view of the RTX Spark laptop with a unified memory callout and a spec comparison table.">
+    <title>RTX Spark Exploded View</title>
+    <link rel="stylesheet" href="/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#comparison">Skip to spec comparison</a>
+
+    <header class="site-header">
+      <p class="eyebrow">NVIDIA RTX Spark</p>
+      <h1>RTX Spark Exploded View</h1>
+      <p class="lede">Explode the laptop to see how the superchip and its unified memory sit inside, then compare its published specs side by side.</p>
+    </header>
+
+    <noscript>
+      <p class="notice">This page needs JavaScript to show the 3D view and the comparison table.</p>
+    </noscript>
+
+    <main id="main">
+      <div class="layout">
+        <section id="viewer" class="viewer" aria-labelledby="viewer-heading">
+          <h2 id="viewer-heading" class="section-title">Exploded view</h2>
+          <canvas id="scene" class="scene" width="960" height="720" role="img" aria-label="Stylised exploded view of the RTX Spark laptop. Select a part to read about it."></canvas>
+          <p id="viewer-caption" class="viewer-caption">Stylised layout, not to scale</p>
+          <div class="explode-control">
+            <label for="explode-slider">Explode</label>
+            <input id="explode-slider" type="range" min="0" max="100" step="1" value="0">
+          </div>
+          <div id="viewer-fallback" class="viewer-fallback" role="status" hidden></div>
+          <ul id="part-list" class="part-list" aria-label="Laptop parts" hidden></ul>
+        </section>
+
+        <aside id="detail-panel" class="panel detail-panel" aria-labelledby="detail-heading" aria-live="polite">
+          <h2 id="detail-heading" class="section-title">Component details</h2>
+          <p class="detail-empty">Click a part to inspect it.</p>
+        </aside>
+
+        <aside id="memory-callout" class="panel memory-callout" aria-labelledby="memory-heading">
+          <h2 id="memory-heading" class="section-title">Unified memory</h2>
+        </aside>
+      </div>
+
+      <section id="comparison" class="panel comparison" aria-labelledby="comparison-heading">
+        <h2 id="comparison-heading" class="section-title">Spec comparison</h2>
+        <div class="comparison-controls">
+          <label for="gpu-select">Compare the laptop with</label>
+          <select id="gpu-select"></select>
+        </div>
+        <table id="comparison-table" class="comparison-table"></table>
+        <p id="comparison-note" class="comparison-note"></p>
+      </section>
+    </main>
+
+    <footer id="sources" class="sources"></footer>
+
+    <script type="module" src="/js/main.mjs"></script>
+  </body>
+</html>
