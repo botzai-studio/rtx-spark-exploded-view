@@ -1,0 +1,140 @@
+{
+  "laptop": {
+    "id": "rtx-spark-n1x-laptop",
+    "name": "RTX Spark laptop (N1X, 6144-core GPU)",
+    "cpu": "20-core NVIDIA Grace CPU",
+    "gpu": "6144-core NVIDIA Blackwell RTX GPU",
+    "gpuCores": 6144,
+    "unifiedMemoryGB": 128,
+    "memoryType": "LPDDR5X unified (shared by CPU and GPU)",
+    "memoryBus": "256-bit",
+    "memoryBandwidth": "Up to 300 GB/s (theoretical)",
+    "powerDraw": "45-80 W TDP (CPU and GPU together)",
+    "aiPerformance": "1 petaflop (FP4)",
+    "sourceUrl": "https://www.nvidia.com/en-us/products/rtx-spark/specifications/",
+    "secondarySourceUrl": "https://www.notebookcheck.net/NVIDIA-RTX-Spark-N1X-6144-Core-Blackwell-GPU-Benchmarks-and-Specs.1428028.0.html",
+    "checkedOn": "2026-12-10"
+  },
+  "components": [
+    {
+      "id": "chassis",
+      "label": "Bottom chassis",
+      "description": "Aluminium base that holds every other part.",
+      "size": [14, 0.4, 10],
+      "position": [0, 0.2, 0],
+      "explodeOffset": [0, -2.5, 0],
+      "color": "#2a2f36",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "battery",
+      "label": "Battery",
+      "description": "Battery pack at the front of the chassis.",
+      "size": [10, 0.35, 3],
+      "position": [0, 0.6, 2.9],
+      "explodeOffset": [0, -1, 4],
+      "color": "#39414b",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "mainboard",
+      "label": "Mainboard",
+      "description": "Board that carries the superchip, memory, and ports.",
+      "size": [12, 0.1, 5],
+      "position": [0, 0.55, -1.9],
+      "explodeOffset": [0, 0.5, 0],
+      "color": "#1f6f3f",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "n1x",
+      "label": "RTX Spark N1X superchip",
+      "description": "One package with a 20-core NVIDIA Grace CPU and a 6144-core NVIDIA Blackwell RTX GPU, rated 45-80 W for both together.",
+      "size": [2.4, 0.2, 2.4],
+      "position": [-1.5, 0.75, -1.9],
+      "explodeOffset": [-1.5, 2.5, 0],
+      "color": "#76b900",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "memory",
+      "label": "LPDDR5X unified memory",
+      "description": "Up to 128 GB of LPDDR5X on a 256-bit bus, shared by the CPU and GPU instead of separate system RAM and VRAM.",
+      "size": [2.4, 0.15, 1.2],
+      "position": [1.5, 0.72, -1.9],
+      "explodeOffset": [1.5, 2.5, 0],
+      "color": "#00c2ff",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "cooling",
+      "label": "Vapour chamber and fans",
+      "description": "Cooling assembly over the superchip and memory.",
+      "size": [9, 0.3, 4],
+      "position": [0, 1.05, -1.9],
+      "explodeOffset": [0, 4.5, 0],
+      "color": "#8a939e",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "keyboard",
+      "label": "Keyboard deck",
+      "description": "Keyboard and touchpad deck.",
+      "size": [13, 0.3, 9.5],
+      "position": [0, 1.4, 0],
+      "explodeOffset": [0, 6.5, 0],
+      "color": "#15181d",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "display",
+      "label": "Display panel",
+      "description": "The screen panel, shown closed over the keyboard.",
+      "size": [13, 0.15, 8.6],
+      "position": [0, 1.65, 0],
+      "explodeOffset": [0, 8.5, 0],
+      "color": "#0b0d10",
+      "laptopId": "rtx-spark-n1x-laptop"
+    },
+    {
+      "id": "lid",
+      "label": "Display lid",
+      "description": "Outer lid that protects the display.",
+      "size": [14, 0.3, 10],
+      "position": [0, 1.9, 0],
+      "explodeOffset": [0, 10.5, 0],
+      "color": "#2a2f36",
+      "laptopId": "rtx-spark-n1x-laptop"
+    }
+  ],
+  "comparisonGpus": [
+    {
+      "id": "rtx-5090-laptop",
+      "name": "GeForce RTX 5090 Laptop GPU",
+      "gpuCores": 10496,
+      "vramGB": 24,
+      "memoryType": "GDDR7 (dedicated to the GPU)",
+      "memoryBus": "256-bit",
+      "memoryBandwidth": "896 GB/s",
+      "tgp": "95-150 W TGP (GPU only)",
+      "aiPerformance": "1824 AI TOPS",
+      "sourceUrl": "https://www.nvidia.com/en-us/geforce/laptops/50-series/",
+      "secondarySourceUrl": "https://www.notebookcheck.net/Nvidia-GeForce-RTX-5090-Laptop-Benchmarks-and-Specs.934947.0.html",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "rtx-5070-ti-laptop",
+      "name": "GeForce RTX 5070 Ti Laptop GPU",
+      "gpuCores": 5888,
+      "vramGB": 12,
+      "memoryType": "GDDR7 (dedicated to the GPU)",
+      "memoryBus": "192-bit",
+      "memoryBandwidth": "672 GB/s",
+      "tgp": null,
+      "aiPerformance": "992 AI TOPS",
+      "sourceUrl": "https://www.nvidia.com/en-us/geforce/laptops/50-series/",
+      "secondarySourceUrl": "https://www.nvidia.com/en-us/geforce/laptops/50-series/",
+      "checkedOn": "2026-12-10"
+    }
+  ]
+}

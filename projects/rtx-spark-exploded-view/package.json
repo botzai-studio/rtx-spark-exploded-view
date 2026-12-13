@@ -1,0 +1,14 @@
+{
+  "name": "rtx-spark-exploded-view",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A dark, interactive exploded view of the RTX Spark laptop with a unified memory callout and a spec comparison table.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
